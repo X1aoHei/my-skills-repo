@@ -1,0 +1,4 @@
+interface:
+  display_name: "桌面产品交互演示"
+  short_description: "从 Windows EXE、源码或截图制作可嵌入官网的交互演示"
+  default_prompt: "使用 $desktop-product-demo 为我的 Windows 应用采集演示素材并生成可嵌入官网的交互演示。"
